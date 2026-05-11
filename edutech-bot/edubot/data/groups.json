@@ -1,0 +1,248 @@
+{
+  "0dan": [
+    {
+      "id": "0dan-1",
+      "days": "Dush/Chor",
+      "time": "18:00",
+      "max_students": 10,
+      "current_students": 6,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 350000,
+      "description": ""
+    },
+    {
+      "id": "0dan-2",
+      "days": "Ses/Pay",
+      "time": "10:00",
+      "max_students": 10,
+      "current_students": 9,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 350000,
+      "description": ""
+    },
+    {
+      "id": "0dan-3",
+      "days": "Dush/Chor",
+      "time": "15:00",
+      "max_students": 10,
+      "current_students": 0,
+      "start_date": "2025-04-01",
+      "is_open": false,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 350000,
+      "description": ""
+    }
+  ],
+  "A1": [
+    {
+      "id": "A1-1",
+      "days": "Dush/Chor",
+      "time": "18:00",
+      "max_students": 10,
+      "current_students": 7,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 350000,
+      "description": ""
+    },
+    {
+      "id": "A1-2",
+      "days": "Ses/Pay",
+      "time": "10:00",
+      "max_students": 10,
+      "current_students": 9,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 350000,
+      "description": ""
+    },
+    {
+      "id": "A1-3",
+      "days": "Dush/Chor",
+      "time": "15:00",
+      "max_students": 10,
+      "current_students": 0,
+      "start_date": "2025-04-01",
+      "is_open": false,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 350000,
+      "description": ""
+    }
+  ],
+  "A2": [
+    {
+      "id": "A2-1",
+      "days": "Dush/Chor",
+      "time": "18:00",
+      "max_students": 10,
+      "current_students": 6,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 400000,
+      "description": ""
+    },
+    {
+      "id": "A2-2",
+      "days": "Ses/Pay",
+      "time": "10:00",
+      "max_students": 10,
+      "current_students": 9,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 400000,
+      "description": ""
+    },
+    {
+      "id": "A2-3",
+      "days": "Dush/Chor",
+      "time": "15:00",
+      "max_students": 10,
+      "current_students": 0,
+      "start_date": "2025-04-01",
+      "is_open": false,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 400000,
+      "description": ""
+    }
+  ],
+  "B1": [
+    {
+      "id": "B1-1",
+      "days": "Dush/Chor",
+      "time": "18:00",
+      "max_students": 10,
+      "current_students": 6,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 450000,
+      "description": ""
+    },
+    {
+      "id": "B1-2",
+      "days": "Ses/Pay",
+      "time": "10:00",
+      "max_students": 10,
+      "current_students": 9,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 450000,
+      "description": ""
+    },
+    {
+      "id": "B1-3",
+      "days": "Dush/Chor",
+      "time": "15:00",
+      "max_students": 10,
+      "current_students": 0,
+      "start_date": "2025-04-01",
+      "is_open": false,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 450000,
+      "description": ""
+    }
+  ],
+  "B2": [
+    {
+      "id": "B2-1",
+      "days": "Dush/Chor",
+      "time": "18:00",
+      "max_students": 10,
+      "current_students": 6,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 500000,
+      "description": ""
+    },
+    {
+      "id": "B2-2",
+      "days": "Ses/Pay",
+      "time": "10:00",
+      "max_students": 10,
+      "current_students": 9,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 500000,
+      "description": ""
+    },
+    {
+      "id": "B2-3",
+      "days": "Dush/Chor",
+      "time": "15:00",
+      "max_students": 10,
+      "current_students": 0,
+      "start_date": "2025-04-01",
+      "is_open": false,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 500000,
+      "description": ""
+    }
+  ],
+  "C1": [
+    {
+      "id": "C1-1",
+      "days": "Dush/Chor",
+      "time": "18:00",
+      "max_students": 10,
+      "current_students": 6,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 550000,
+      "description": ""
+    },
+    {
+      "id": "C1-2",
+      "days": "Ses/Pay",
+      "time": "10:00",
+      "max_students": 10,
+      "current_students": 9,
+      "start_date": null,
+      "is_open": true,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 550000,
+      "description": ""
+    },
+    {
+      "id": "C1-3",
+      "days": "Dush/Chor",
+      "time": "15:00",
+      "max_students": 10,
+      "current_students": 0,
+      "start_date": "2025-04-01",
+      "is_open": false,
+      "teacher": "Aziza Karimova",
+      "location": "Chilonzor 5, 3-qavat",
+      "price": 550000,
+      "description": ""
+    }
+  ]
+}
